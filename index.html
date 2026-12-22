@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wallace Soares, portfólio</title>
-<meta name="description" content="Sistemas web, planilhas, vídeos animados, jogos, páginas e automações por Wallace Soares, de Belo Horizonte.">
+<meta name="description" content="Branding, templates, sistemas web, planilhas, vídeos animados, jogos, páginas e automações por Wallace Soares, de Belo Horizonte.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -49,7 +49,18 @@ figcaption{font-size:14px;margin-top:10px}
 .pixel{image-rendering:pixelated;width:100%;border-radius:12px}
 pre{margin:0;background:var(--tinta);color:#e4f0ec;padding:22px;border-radius:12px;font:14px/1.7 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto}
 .so-pdf{display:none}
-@media(max-width:820px){.topo .dentro,.lado,.lado.vira{grid-template-columns:minmax(0,1fr)}.lado.vira .texto{order:0}
+h3{font-size:24px;line-height:1.15;margin:0}
+.menu{display:flex;gap:4px;overflow-x:auto;background:var(--tinta);color:#fff;padding:0 max(calc(5vw - 14px),2px)}
+.menu a{flex:none;padding:14px;text-decoration:none;font-weight:500;font-size:16px}.menu a:hover{text-decoration:underline}
+.goiaba{background:#c93a45;color:#fff}.goiaba .botao{background:#fff5e1;color:#3a1d16}.goiaba .etiqueta{background:#3a1d16}
+.cabeca{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(28px,4vw,64px);margin-bottom:36px;align-items:end}
+.marca{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.marca img,.posts img,.reels>*{border-radius:12px}
+.posts{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:14px}.posts img{grid-column:span 4}.posts img:nth-child(n+6){grid-column:span 5}.posts img:nth-child(6){grid-column:6/span 5}
+.reels{display:grid;grid-template-columns:2fr 1fr;gap:12px;align-items:start;max-width:620px}.reels>:first-child{grid-row:span 2}.reels video{width:100%;height:auto;display:block;background:#2b2f8f}
+blockquote{margin:0;font-size:clamp(24px,2.8vw,36px);line-height:1.25;font-weight:700;letter-spacing:-.01em;color:var(--verde)}
+.dois{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,4vw,64px);margin:28px 0 36px}
+@media(max-width:820px){.cabeca,.dois,.marca{grid-template-columns:minmax(0,1fr)}.posts img,.posts img:nth-child(n){grid-column:span 10}.posts img:nth-child(5){grid-column:6/span 10}
+.topo .dentro,.lado,.lado.vira{grid-template-columns:minmax(0,1fr)}.lado.vira .texto{order:0}
 .banners{grid-template-columns:repeat(2,minmax(0,1fr))}.banners :last-child{grid-column:1/-1;max-width:260px;margin:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{
@@ -63,7 +74,11 @@ body{font-size:15px}
 .duas{gap:12px}.duas img{max-height:84mm;width:auto}
 .banners{grid-template-columns:16fr 16fr 9fr;margin-top:8mm}.banners :last-child{grid-column:auto;max-width:100%}
 .tela{box-shadow:none;border:1px solid #1d2b2a40}
-.so-tela{display:none}
+.so-tela,.reels video{display:none!important}
+.cabeca,.dois,.marca{grid-template-columns:repeat(2,minmax(0,1fr))}.cabeca{margin-bottom:7mm}
+.posts{display:flex;gap:3mm;align-items:flex-end}.posts img,.posts img:nth-child(n){width:0;height:auto;flex:4 1 0}
+.reels{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none;gap:4mm}.reels>:first-child{grid-row:auto}
+.dois{margin:6mm 0}
 .so-pdf{display:block;font-size:13px;overflow-wrap:anywhere}
 pre{font-size:11px;white-space:pre-wrap}
 }
@@ -73,13 +88,14 @@ pre{font-size:11px;white-space:pre-wrap}
 <header class="faixa topo"><div class="dentro">
   <div class="texto">
     <h1>Wallace Soares</h1>
-    <p>Faço sistemas web simples, páginas, planilhas, automações em Python, vídeos animados e peças para redes sociais. Trabalho de Belo Horizonte, a distância.</p>
+    <p>Faço identidade visual, templates para redes sociais, vídeos, páginas, sistemas web simples e planilhas. Trabalho de Belo Horizonte, a distância.</p>
     <p>Os trabalhos abaixo são projetos próprios e amostras. Marcas e dados fictícios estão identificados em cada um.</p>
     <div class="links"><a class="botao" href="#escala">Ver os trabalhos</a><a class="botao leve" href="https://github.com/wallaugusto13">GitHub</a><a class="botao leve so-tela" href="Wallace-Soares-Portfolio.pdf">Versão em PDF</a></div>
   </div>
   <figure><img src="img/luna-rua.jpg" width="1280" height="720" alt="Luna, uma menina de casaco amarelo, agachada na rua diante do cachorro Pipoca, que segura um mapa do tesouro">
   <figcaption>Cena da amostra de vídeo “Luna e Pipoca”</figcaption></figure>
 </div></header>
+<nav class="menu so-tela" aria-label="Trabalhos"><a href="#escala">Sistema</a><a href="#video">Animação</a><a href="#marca">Branding</a><a href="#templates">Templates</a><a href="#reels">Reels</a><a href="#planilha">Planilha</a><a href="#jogo">Jogo</a><a href="#roteiro">Roteiro</a><a href="#banners">Banners</a><a href="#cafe">Página</a><a href="#codigo">Código</a></nav>
 <main>
 <section class="faixa" id="escala"><div class="dentro lado">
   <div class="texto">
@@ -104,6 +120,38 @@ pre{font-size:11px;white-space:pre-wrap}
   </div>
   <div class="cenas"><img src="img/luna-rua.jpg" width="1280" height="720" alt="Luna e Pipoca com o mapa do tesouro"><img src="img/luna-quarto.jpg" width="900" height="506" alt="Luna no quarto vê Pipoca na janela"><img src="img/luna-parque.jpg" width="900" height="506" alt="Luna e Pipoca correm no parque"></div>
 </div></section>
+<section class="faixa goiaba" id="marca"><div class="dentro">
+  <div class="cabeca"><div class="texto">
+    <span class="etiqueta">Amostra, marca fictícia</span>
+    <h2>Trem de Broa: identidade de uma padaria mineira</h2>
+  </div><div class="texto">
+    <p>O corpo da locomotiva é uma broa de fubá. A partir dessa ideia vieram o nome, o logo e suas versões, as cores, as fontes e as aplicações, reunidos em um manual de 5 páginas.</p>
+    <div class="links"><a class="botao" href="https://wallaugusto13.github.io/arquivos/manual-trem-de-broa.pdf">Abrir o manual</a></div>
+    <p class="so-pdf">wallaugusto13.github.io/arquivos/manual-trem-de-broa.pdf</p>
+  </div></div>
+  <div class="marca"><img src="img/marca-5.jpg" width="1560" height="975" alt="Sacola, etiqueta, cartão fidelidade e caneca da Trem de Broa"><img src="img/marca-2.jpg" width="1560" height="975" alt="Conceito e versões do logo da Trem de Broa"></div>
+</div></section>
+<section class="faixa" id="templates"><div class="dentro">
+  <div class="cabeca"><div class="texto">
+    <span class="etiqueta">Amostra, marca fictícia</span>
+    <h2>Templates para redes sociais</h2>
+  </div><div class="texto">
+    <p>Cinco posts e dois stories da Trem de Broa. Textos, preços e cores são editáveis em PowerPoint, então o cliente atualiza o conteúdo sozinho.</p>
+    <div class="links"><a class="botao" href="https://wallaugusto13.github.io/arquivos/templates-trem-de-broa.zip">Baixar os templates</a></div>
+    <p class="so-pdf">wallaugusto13.github.io/arquivos/templates-trem-de-broa.zip</p>
+  </div></div>
+  <div class="posts"><img src="img/post-1.jpg" width="720" height="900" alt="Post de produto com broa e preço"><img src="img/post-2.jpg" width="720" height="900" alt="Post do café da tarde"><img src="img/post-3.jpg" width="720" height="900" alt="Cardápio da semana"><img src="img/post-4.jpg" width="720" height="900" alt="Dica de conservação em três passos"><img src="img/post-5.jpg" width="720" height="900" alt="Aviso de horário de feriado"><img src="img/story-1.jpg" width="720" height="1280" alt="Story da fornada do dia"><img src="img/story-2.jpg" width="720" height="1280" alt="Story com enquete"></div>
+</div></section>
+<section class="faixa claro" id="reels"><div class="dentro lado">
+  <div class="texto">
+    <span class="etiqueta">Amostra, aplicativo fictício</span>
+    <h2>Lembrô: anúncio vertical para Reels e TikTok</h2>
+    <p>Quinze segundos com a dor do estudante na abertura, três telas do aplicativo e a chamada final. Os textos são grandes para funcionar também sem som.</p>
+    <p class="tec">Animação feita com código, em 1080 × 1920. Trilha própria.</p>
+    <p class="so-pdf">Vídeo: wallaugusto13.github.io/#reels</p>
+  </div>
+  <div class="reels"><video class="so-tela" controls playsinline preload="none" poster="img/lembro.jpg" width="720" height="1280" src="arquivos/video-lembro.mp4"></video><img class="so-pdf" src="img/lembro.jpg" width="720" height="1280" alt="Tela de cartões do Lembrô"><img src="img/lembro-8.jpg" width="540" height="960" alt="Tela com o avanço da semana"><img src="img/lembro-11.jpg" width="540" height="960" alt="Tela com a revisão do dia"></div>
+</div></section>
 <section class="faixa" id="planilha"><div class="dentro lado">
   <div class="texto">
     <span class="etiqueta">Amostra, dados fictícios</span>
@@ -127,6 +175,17 @@ pre{font-size:11px;white-space:pre-wrap}
   </div>
   <img class="pixel" src="img/jogo.png" width="768" height="500" alt="Planta da clínica em pixel art, com consultórios, laboratório, raio-X, recepção, centro cirúrgico e internação">
 </div></section>
+<section class="faixa claro" id="roteiro"><div class="dentro lado vira">
+  <div class="texto">
+    <span class="etiqueta">Amostra de roteiro</span>
+    <h2>A Loira do Bonfim: roteiro de vídeo narrado</h2>
+    <p>Dois minutos sobre a lenda mais famosa do cemitério de Belo Horizonte, com narração, imagem e som marcados por tempo.</p>
+    <p>As datas foram conferidas em mais de uma fonte, e o que é só boato aparece como boato.</p>
+    <div class="links"><a class="botao" href="https://wallaugusto13.github.io/arquivos/roteiro-loira-do-bonfim.pdf">Ler o roteiro</a></div>
+    <p class="so-pdf">wallaugusto13.github.io/arquivos/roteiro-loira-do-bonfim.pdf</p>
+  </div>
+  <blockquote>“Belo Horizonte, madrugada. Uma mulher loira faz sinal para um táxi e pede uma corrida até o bairro Bonfim. O motorista só vai entender o endereço quando parar o carro.”</blockquote>
+</div></section>
 <section class="faixa" id="banners"><div class="dentro">
   <div class="texto">
     <span class="etiqueta">Amostra, marca fictícia</span>
@@ -146,14 +205,19 @@ pre{font-size:11px;white-space:pre-wrap}
   </div>
   <img class="tela" src="img/cafe.jpg" width="1400" height="876" alt="Página inicial do Café Serrano">
 </div></section>
-<section class="faixa" id="python"><div class="dentro lado">
-  <div class="texto">
-    <span class="etiqueta">Projeto de estudo</span>
-    <h2>Organizador de arquivos em Python</h2>
+<section class="faixa" id="codigo"><div class="dentro">
+  <div class="texto"><span class="etiqueta">Projetos de estudo</span><h2>Código em Python e Java</h2></div>
+  <div class="dois">
+    <div class="texto"><h3>Organizador de arquivos</h3>
     <p>Separa uma pasta bagunçada em subpastas por tipo. Dá para simular antes, nenhum arquivo é sobrescrito e no fim sai um relatório em CSV.</p>
-    <p class="tec">Python, com testes automatizados.</p>
+    <p class="tec">Python, com 6 testes automatizados.</p>
     <div class="links"><a class="botao" href="https://github.com/wallaugusto13/python-organizador-arquivos">Ver o código</a></div>
-    <p class="so-pdf">github.com/wallaugusto13/python-organizador-arquivos</p>
+    <p class="so-pdf">github.com/wallaugusto13/python-organizador-arquivos</p></div>
+    <div class="texto"><h3>Agenda de contatos</h3>
+    <p>Cadastra, busca, edita e exclui contatos pelo terminal e guarda tudo em um banco SQLite. Confere campos obrigatórios e não aceita e-mail repetido.</p>
+    <p class="tec">Java, JDBC e SQL, com 5 testes automatizados.</p>
+    <div class="links"><a class="botao" href="https://github.com/wallaugusto13/java-crud-contatos">Ver o código</a></div>
+    <p class="so-pdf">github.com/wallaugusto13/java-crud-contatos</p></div>
   </div>
 <pre>$ python organizador.py Downloads --simular
 
