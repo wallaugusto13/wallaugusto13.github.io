@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wallace Soares, portfólio</title>
+<meta name="description" content="Sistemas web, vídeos animados, jogos, páginas e automações por Wallace Soares, de Belo Horizonte.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--amarelo:#f7cf33;--verde:#1f5f59;--tinta:#1d2b2a;--coral:#c8352b;--claro:#e4f0ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--tinta);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+h1,h2,p,ul,dl,dd,figure{margin:0}
+h1{font-size:clamp(36px,5vw,52px);line-height:1.05;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.08;font-weight:800;letter-spacing:-.015em}
+.faixa{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+.dentro{max-width:1240px;margin:auto}
+.topo{background:var(--amarelo)}
+.topo .dentro,.lado{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:center}
+.lado.vira{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.lado.vira .texto{order:2}
+.texto{display:grid;gap:16px;justify-items:start}
+.texto p{max-width:60ch}
+.topo p{font-size:19px}
+.topo img{border-radius:14px}
+figcaption{font-size:14px;margin-top:10px}
+.etiqueta{background:var(--tinta);color:#fff;border-radius:6px;padding:4px 10px;font-size:14px;font-weight:500}
+.tec{font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.botao{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border-radius:8px;background:var(--tinta);color:#fff;text-decoration:none;font-weight:700}
+.botao.leve{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.botao:hover{text-decoration:underline}
+.claro{background:var(--claro)}
+.verde{background:var(--verde);color:#fff}
+.verde .botao{background:var(--amarelo);color:var(--tinta)}
+.verde .botao.leve{background:none;color:#fff}
+.verde .etiqueta{background:#fff;color:var(--tinta)}
+.tela{border-radius:10px;box-shadow:0 10px 30px #1d2b2a30}
+.duas{display:grid;gap:20px}
+.cenas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cenas>:first-child{grid-column:1/-1}
+.cenas img{border-radius:10px}
+.banners{display:grid;grid-template-columns:16fr 16fr 9fr;gap:14px;margin-top:32px}
+.pixel{image-rendering:pixelated;width:100%;border-radius:12px}
+pre{margin:0;background:var(--tinta);color:#e4f0ec;padding:22px;border-radius:12px;font:14px/1.7 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto}
+.so-pdf{display:none}
+@media(max-width:820px){.topo .dentro,.lado,.lado.vira{grid-template-columns:minmax(0,1fr)}.lado.vira .texto{order:0}
+.banners{grid-template-columns:repeat(2,minmax(0,1fr))}.banners :last-child{grid-column:1/-1;max-width:260px;margin:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+@page{size:297mm 210mm;margin:0}
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{font-size:15px}
+.faixa{height:210mm;padding:12mm 16mm;display:flex;align-items:center;break-after:page;break-inside:avoid;overflow:hidden}
+.faixa:last-of-type{break-after:auto}
+.dentro{width:100%}
+.topo .dentro,.lado{grid-template-columns:5fr 7fr;gap:12mm}.lado.vira{grid-template-columns:7fr 5fr}.lado.vira .texto{order:2}
+.duas{gap:12px}.duas img{max-height:84mm;width:auto}
+.banners{grid-template-columns:16fr 16fr 9fr;margin-top:8mm}.banners :last-child{grid-column:auto;max-width:100%}
+.tela{box-shadow:none;border:1px solid #1d2b2a40}
+.so-tela{display:none}
+.so-pdf{display:block;font-size:13px;overflow-wrap:anywhere}
+pre{font-size:11px;white-space:pre-wrap}
+}
+</style>
+</head>
+<body>
+<header class="faixa topo"><div class="dentro">
+  <div class="texto">
+    <h1>Wallace Soares</h1>
+    <p>Faço sistemas web simples, páginas, automações em Python, vídeos animados e peças para redes sociais. Trabalho de Belo Horizonte, a distância.</p>
+    <p>Os trabalhos abaixo são projetos próprios e amostras. Marcas e dados fictícios estão identificados em cada um.</p>
+    <div class="links"><a class="botao" href="#escala">Ver os trabalhos</a><a class="botao leve" href="https://github.com/wallaugusto13">GitHub</a><a class="botao leve so-tela" href="Wallace-Soares-Portfolio.pdf">Versão em PDF</a></div>
+  </div>
+  <figure><img src="img/luna-rua.jpg" width="1280" height="720" alt="Luna, uma menina de casaco amarelo, agachada na rua diante do cachorro Pipoca, que segura um mapa do tesouro">
+  <figcaption>Cena da amostra de vídeo “Luna e Pipoca”</figcaption></figure>
+</div></header>
+<main>
+<section class="faixa" id="escala"><div class="dentro lado">
+  <div class="texto">
+    <span class="etiqueta">Projeto próprio, dados fictícios</span>
+    <h2>Escala Fácil: plantões de home care em um só lugar</h2>
+    <p>Fui supervisor operacional em home care, organizando cerca de 6 mil plantões por mês. O sistema nasceu dessa rotina, em que as escalas ficam espalhadas entre planilhas e grupos de WhatsApp.</p>
+    <p>Ele mostra quem confirmou o plantão do dia, monta a escala mensal de cada paciente e reúne o cadastro dos profissionais. Também copia a mensagem de confirmação pronta para o WhatsApp.</p>
+    <p class="tec">HTML, CSS e JavaScript, sem frameworks. Funciona no celular.</p>
+    <div class="links"><a class="botao" href="https://wallaugusto13.github.io/sistema-escalas-homecare/">Abrir o sistema</a><a class="botao leve" href="https://github.com/wallaugusto13/sistema-escalas-homecare">Ver o código</a></div>
+    <p class="so-pdf">wallaugusto13.github.io/sistema-escalas-homecare</p>
+  </div>
+  <div class="duas"><img class="tela" src="img/escala-dia.jpg" width="1600" height="1000" alt="Tela de plantões do dia, com confirmados e a confirmar"><img class="tela" src="img/escala-mes.jpg" width="1600" height="1000" alt="Escala mensal de um paciente fictício em formato de calendário"></div>
+</div></section>
+<section class="faixa claro" id="video"><div class="dentro lado vira">
+  <div class="texto">
+    <span class="etiqueta">Amostra, feita com apoio de IA</span>
+    <h2>Luna e Pipoca: vídeo animado de 17 segundos</h2>
+    <p>Uma história infantil curta, com narração em português e trilha. Os personagens foram definidos antes, para manter a mesma aparência em todas as cenas.</p>
+    <p class="tec">Imagens, animação, voz e música geradas por IA. Montagem com Python e FFmpeg.</p>
+    <div class="links"><a class="botao" href="https://youtu.be/pddMJRRQvkc">Assistir no YouTube</a></div>
+    <p class="so-pdf">youtu.be/pddMJRRQvkc</p>
+  </div>
+  <div class="cenas"><img src="img/luna-rua.jpg" width="1280" height="720" alt="Luna e Pipoca com o mapa do tesouro"><img src="img/luna-quarto.jpg" width="900" height="506" alt="Luna no quarto vê Pipoca na janela"><img src="img/luna-parque.jpg" width="900" height="506" alt="Luna e Pipoca correm no parque"></div>
+</div></section>
+<section class="faixa verde" id="jogo"><div class="dentro lado">
+  <div class="texto">
+    <span class="etiqueta">Projeto próprio, em desenvolvimento</span>
+    <h2>Clínica Vet Idle: um jogo sobre a rotina veterinária</h2>
+    <p>Você recebe os pacientes, abre salas, contrata a equipe e leva a clínica de uma cidade para outra. O tema vem da minha formação em Medicina Veterinária pela UFMG.</p>
+    <p class="tec">JavaScript e Phaser. Arte de Kenney, de uso livre (CC0).</p>
+    <div class="links"><a class="botao" href="https://wallaugusto13.github.io/clinica-vet-idle/">Jogar no navegador</a><a class="botao leve" href="https://github.com/wallaugusto13/clinica-vet-idle">Ver o código</a></div>
+    <p class="so-pdf">wallaugusto13.github.io/clinica-vet-idle</p>
+  </div>
+  <img class="pixel" src="img/jogo.png" width="768" height="500" alt="Planta da clínica em pixel art, com consultórios, laboratório, raio-X, recepção, centro cirúrgico e internação">
+</div></section>
+<section class="faixa" id="banners"><div class="dentro">
+  <div class="texto">
+    <span class="etiqueta">Amostra, marca fictícia</span>
+    <h2>Vértice: banners para redes sociais</h2>
+    <p>Duas peças quadradas para o feed e uma vertical para story, com a mesma identidade visual, para uma consultoria inventada.</p>
+  </div>
+  <div class="banners"><img src="img/banner1.jpg" width="900" height="900" alt="Banner institucional da Vértice"><img src="img/banner2.jpg" width="900" height="900" alt="Banner de credibilidade da Vértice"><img src="img/banner3.jpg" width="720" height="1280" alt="Story da Vértice sobre diagnóstico"></div>
+</div></section>
+<section class="faixa claro" id="cafe"><div class="dentro lado vira">
+  <div class="texto">
+    <span class="etiqueta">Projeto de estudo, empresa fictícia</span>
+    <h2>Café Serrano: página de cafeteria</h2>
+    <p>Página de apresentação com cardápio filtrado por categoria e formulário de contato que confere os campos antes do envio. Ela se ajusta ao celular.</p>
+    <p class="tec">HTML, CSS e JavaScript.</p>
+    <div class="links"><a class="botao" href="https://wallaugusto13.github.io/landing-page-cafeteria/">Abrir a página</a><a class="botao leve" href="https://github.com/wallaugusto13/landing-page-cafeteria">Ver o código</a></div>
+    <p class="so-pdf">wallaugusto13.github.io/landing-page-cafeteria</p>
+  </div>
+  <img class="tela" src="img/cafe.jpg" width="1400" height="876" alt="Página inicial do Café Serrano">
+</div></section>
+<section class="faixa" id="python"><div class="dentro lado">
+  <div class="texto">
+    <span class="etiqueta">Projeto de estudo</span>
+    <h2>Organizador de arquivos em Python</h2>
+    <p>Separa uma pasta bagunçada em subpastas por tipo. Dá para simular antes, nenhum arquivo é sobrescrito e no fim sai um relatório em CSV.</p>
+    <p class="tec">Python, com testes automatizados.</p>
+    <div class="links"><a class="botao" href="https://github.com/wallaugusto13/python-organizador-arquivos">Ver o código</a></div>
+    <p class="so-pdf">github.com/wallaugusto13/python-organizador-arquivos</p>
+  </div>
+<pre>$ python organizador.py Downloads --simular
+
+contrato.pdf   -> Documentos/contrato.pdf
+foto.png       -> Imagens/foto.png
+script.py      -> Codigo/script.py
+vendas.xlsx    -> Planilhas/vendas.xlsx
+video.mp4      -> Videos/video.mp4
+
+(Simulação: nenhum arquivo foi movido.)</pre>
+</div></section>
+</main>
+<footer class="faixa topo" id="contato"><div class="dentro" style="display:block"><div class="texto">
+  <h2>Quer conversar sobre um projeto?</h2>
+  <p>Me chame pela plataforma em que você recebeu este portfólio. Conte o que precisa e para quando.</p>
+  <p class="tec">Uso ferramentas de IA como apoio no meu trabalho e reviso tudo antes da entrega.</p>
+</div></div></footer>
+</body>
+</html>
