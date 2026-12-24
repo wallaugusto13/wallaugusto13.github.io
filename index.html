@@ -1,261 +1,36 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wallace Soares, portfólio</title>
-<meta name="description" content="Branding, templates, sistemas web, planilhas, vídeos animados, jogos, páginas e automações por Wallace Soares, de Belo Horizonte.">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light;--amarelo:#f7cf33;--verde:#1f5f59;--tinta:#1d2b2a;--coral:#c8352b;--claro:#e4f0ec}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:var(--tinta);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit}
-a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
-h1,h2,p,ul,dl,dd,figure{margin:0}
-h1{font-size:clamp(36px,5vw,52px);line-height:1.05;font-weight:800;letter-spacing:-.02em}
-h2{font-size:clamp(28px,3.4vw,40px);line-height:1.08;font-weight:800;letter-spacing:-.015em}
-.faixa{padding:clamp(40px,6vw,84px) max(5vw,16px)}
-.dentro{max-width:1240px;margin:auto}
-.topo{background:var(--amarelo)}
-.topo .dentro,.lado{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:center}
-.lado.vira{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
-.lado.vira .texto{order:2}
-.texto{display:grid;gap:16px;justify-items:start}
-.texto p{max-width:60ch}
-.topo p{font-size:19px}
-.topo img{border-radius:14px}
-figcaption{font-size:14px;margin-top:10px}
-.etiqueta{background:var(--tinta);color:#fff;border-radius:6px;padding:4px 10px;font-size:14px;font-weight:500}
-.tec{font-size:15px}
-.links{display:flex;flex-wrap:wrap;gap:12px}
-.botao{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border-radius:8px;background:var(--tinta);color:#fff;text-decoration:none;font-weight:700}
-.botao.leve{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
-.botao:hover{text-decoration:underline}
-.claro{background:var(--claro)}
-.verde{background:var(--verde);color:#fff}
-.verde .botao{background:var(--amarelo);color:var(--tinta)}
-.verde .botao.leve{background:none;color:#fff}
-.verde .etiqueta{background:#fff;color:var(--tinta)}
-.tela{border-radius:10px;box-shadow:0 10px 30px #1d2b2a30}
-.duas{display:grid;gap:20px}
-.cenas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.cenas>:first-child{grid-column:1/-1}
-.cenas img{border-radius:10px}
-.banners{display:grid;grid-template-columns:16fr 16fr 9fr;gap:14px;margin-top:32px}
-.pixel{image-rendering:pixelated;width:100%;border-radius:12px}
-pre{margin:0;background:var(--tinta);color:#e4f0ec;padding:22px;border-radius:12px;font:14px/1.7 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto}
-.so-pdf{display:none}
-h3{font-size:24px;line-height:1.15;margin:0}
-.menu{display:flex;gap:4px;overflow-x:auto;background:var(--tinta);color:#fff;padding:0 max(calc(5vw - 14px),2px)}
-.menu a{flex:none;padding:14px;text-decoration:none;font-weight:500;font-size:16px}.menu a:hover{text-decoration:underline}
-.amarela{background:var(--amarelo)}
-.goiaba{background:#c93a45;color:#fff}.goiaba .botao{background:#fff5e1;color:#3a1d16}.goiaba .etiqueta{background:#3a1d16}
-.cabeca{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(28px,4vw,64px);margin-bottom:36px;align-items:end}
-.marca{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.marca img,.posts img,.reels>*{border-radius:12px}
-.posts{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:14px}.posts img{grid-column:span 4}.posts img:nth-child(n+6){grid-column:span 5}.posts img:nth-child(6){grid-column:6/span 5}
-.reels{display:grid;grid-template-columns:2fr 1fr;gap:12px;align-items:start;max-width:620px}.reels>:first-child{grid-row:span 2}.reels video{width:100%;height:auto;display:block;background:#2b2f8f}
-blockquote{margin:0;font-size:clamp(24px,2.8vw,36px);line-height:1.25;font-weight:700;letter-spacing:-.01em;color:var(--verde)}
-.dois{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,4vw,64px);margin:28px 0 36px}
-@media(max-width:820px){.cabeca,.dois,.marca{grid-template-columns:minmax(0,1fr)}.posts img,.posts img:nth-child(n){grid-column:span 10}.posts img:nth-child(5){grid-column:6/span 10}
-.topo .dentro,.lado,.lado.vira{grid-template-columns:minmax(0,1fr)}.lado.vira .texto{order:0}
-.banners{grid-template-columns:repeat(2,minmax(0,1fr))}.banners :last-child{grid-column:1/-1;max-width:260px;margin:auto}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{
-@page{size:297mm 210mm;margin:0}
-*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
-body{font-size:15px}
-.faixa{height:210mm;padding:12mm 16mm;display:flex;align-items:center;break-after:page;break-inside:avoid;overflow:hidden}
-.faixa:last-of-type{break-after:auto}
-.dentro{width:100%}
-.topo .dentro,.lado{grid-template-columns:5fr 7fr;gap:12mm}.lado.vira{grid-template-columns:7fr 5fr}.lado.vira .texto{order:2}
-.duas{gap:12px}.duas img{max-height:84mm;width:auto}
-.banners{grid-template-columns:16fr 16fr 9fr;margin-top:8mm}.banners :last-child{grid-column:auto;max-width:100%}
-.tela{box-shadow:none;border:1px solid #1d2b2a40}
-.so-tela,.reels video{display:none!important}
-.cabeca,.dois,.marca{grid-template-columns:repeat(2,minmax(0,1fr))}.cabeca{margin-bottom:7mm}
-.posts{display:flex;gap:3mm;align-items:flex-end}.posts img,.posts img:nth-child(n){width:0;height:auto;flex:4 1 0}
-.reels{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none;gap:4mm}.reels>:first-child{grid-row:auto}
-.dois{margin:6mm 0}
-.so-pdf{display:block;font-size:13px;overflow-wrap:anywhere}
-pre{font-size:11px;white-space:pre-wrap}
-}
-</style>
-</head>
-<body>
-<header class="faixa topo"><div class="dentro">
-  <div class="texto">
-    <h1>Wallace Soares</h1>
-    <p>Faço identidade visual, templates para redes sociais, vídeos, páginas, sistemas web simples e planilhas. Trabalho de Belo Horizonte, a distância.</p>
-    <p>Os trabalhos abaixo são projetos próprios e amostras. Marcas e dados fictícios estão identificados em cada um.</p>
-    <div class="links"><a class="botao" href="#escala">Ver os trabalhos</a><a class="botao leve" href="https://github.com/wallaugusto13">GitHub</a><a class="botao leve so-tela" href="Wallace-Soares-Portfolio.pdf">Versão em PDF</a></div>
-  </div>
-  <figure><img src="img/luna-rua.jpg" width="1280" height="720" alt="Luna, uma menina de casaco amarelo, agachada na rua diante do cachorro Pipoca, que segura um mapa do tesouro">
-  <figcaption>Cena da amostra de vídeo “Luna e Pipoca”</figcaption></figure>
-</div></header>
-<nav class="menu so-tela" aria-label="Trabalhos"><a href="#escala">Sistema</a><a href="#app">App</a><a href="#landing">Landing</a><a href="#video">Animação</a><a href="#marca">Branding</a><a href="#templates">Templates</a><a href="#reels">Reels</a><a href="#planilha">Planilha</a><a href="#jogo">Jogo</a><a href="#roteiro">Roteiro</a><a href="#banners">Banners</a><a href="#cafe">Página</a><a href="#codigo">Código</a></nav>
-<main>
-<section class="faixa" id="escala"><div class="dentro lado">
-  <div class="texto">
-    <span class="etiqueta">Projeto próprio, dados fictícios</span>
-    <h2>Escala Fácil: plantões de home care em um só lugar</h2>
-    <p>Fui supervisor operacional em home care, organizando cerca de 6 mil plantões por mês. O sistema nasceu dessa rotina, em que as escalas ficam espalhadas entre planilhas e grupos de WhatsApp.</p>
-    <p>Ele mostra quem confirmou o plantão do dia, monta a escala mensal de cada paciente e reúne o cadastro dos profissionais. Também copia a mensagem de confirmação pronta para o WhatsApp.</p>
-    <p class="tec">HTML, CSS e JavaScript, sem frameworks. Funciona no celular.</p>
-  </div>
-  <div class="duas"><img class="tela" src="img/escala-dia.jpg" width="1600" height="1000" alt="Tela de plantões do dia, com confirmados e a confirmar"><img class="tela" src="img/escala-mes.jpg" width="1600" height="1000" alt="Escala mensal de um paciente fictício em formato de calendário"></div>
-</div></section>
-<section class="faixa amarela" id="app"><div class="dentro lado vira">
-  <div class="texto">
-    <span class="etiqueta">Projeto próprio, protótipo</span>
-    <h2>Passa Lápis: tutor de estudos para o Enem</h2>
-    <p>Aplicativo web com um caderno para cada área. O tutor com inteligência artificial dá dicas antes de entregar a resposta e cria exercícios com correção.</p>
-    <p>Traz mais de mil questões oficiais do Enem, de 2020 a 2025, com correção na hora. Funciona no celular e no computador.</p>
-    <p class="tec">HTML, CSS e JavaScript, feito com apoio de IA. Ainda não tem login, e o tutor pede uma conta Claude.</p>
-    <div class="links"><a class="botao" href="https://claude.ai/artifact/ADi2dr64XetDdWUiA6kbCg">Abrir o app</a></div>
-    <p class="so-pdf">claude.ai/artifact/ADi2dr64XetDdWUiA6kbCg</p>
-  </div>
-  <div class="duas"><img class="tela" src="img/passalapis-tutor.jpg" width="1600" height="1000" alt="Caderno de Matemática com um exercício de múltipla escolha criado pelo tutor"><img class="tela" src="img/passalapis-provas.jpg" width="1600" height="1000" alt="Questão oficial do Enem 2025 com as alternativas para marcar"></div>
-</div></section>
-<section class="faixa claro" id="landing"><div class="dentro lado">
-  <div class="texto">
-    <span class="etiqueta">Amostra, marca fictícia</span>
-    <h2>Cheiro de Novo: landing de agendamento</h2>
-    <p>Página para uma empresa de higienização de estofados e estética automotiva, com antes e depois interativo, perguntas frequentes e pedido de orçamento que monta a mensagem do WhatsApp. Em português e inglês.</p>
-    <p class="tec">HTML, CSS e JavaScript, feita com apoio de IA. Imagens geradas por IA.</p>
-    <div class="links"><a class="botao" href="https://wallaugusto13.github.io/cheiro-de-novo/">Abrir a página</a></div>
-    <p class="so-pdf">wallaugusto13.github.io/cheiro-de-novo</p>
-  </div>
-  <div class="duas"><img class="tela" src="img/limpeza-1.jpg" width="1600" height="1000" alt="Topo da landing Cheiro de Novo"><img class="tela" src="img/limpeza-2.jpg" width="1600" height="925" alt="Comparação de antes e depois de um sofá e de um carro"></div>
-</div></section>
-<section class="faixa claro" id="video"><div class="dentro lado vira">
-  <div class="texto">
-    <span class="etiqueta">Amostra, feita com apoio de IA</span>
-    <h2>Luna e Pipoca: vídeo animado de 17 segundos</h2>
-    <p>Uma história infantil curta, com narração em português e trilha. Os personagens foram definidos antes, para manter a mesma aparência em todas as cenas.</p>
-    <p class="tec">Imagens, animação, voz e música geradas por IA. Montagem com Python e FFmpeg.</p>
-    <div class="links"><a class="botao" href="https://youtu.be/pddMJRRQvkc">Assistir no YouTube</a></div>
-    <p class="so-pdf">youtu.be/pddMJRRQvkc</p>
-  </div>
-  <div class="cenas"><img src="img/luna-rua.jpg" width="1280" height="720" alt="Luna e Pipoca com o mapa do tesouro"><img src="img/luna-quarto.jpg" width="900" height="506" alt="Luna no quarto vê Pipoca na janela"><img src="img/luna-parque.jpg" width="900" height="506" alt="Luna e Pipoca correm no parque"></div>
-</div></section>
-<section class="faixa goiaba" id="marca"><div class="dentro">
-  <div class="cabeca"><div class="texto">
-    <span class="etiqueta">Amostra, marca fictícia</span>
-    <h2>Trem de Broa: identidade de uma padaria mineira</h2>
-  </div><div class="texto">
-    <p>O corpo da locomotiva é uma broa de fubá. A partir dessa ideia vieram o nome, o logo e suas versões, as cores, as fontes e as aplicações, reunidos em um manual de 5 páginas.</p>
-    <div class="links"><a class="botao" href="https://wallaugusto13.github.io/arquivos/manual-trem-de-broa.pdf">Abrir o manual</a></div>
-    <p class="so-pdf">wallaugusto13.github.io/arquivos/manual-trem-de-broa.pdf</p>
-  </div></div>
-  <div class="marca"><img src="img/marca-5.jpg" width="1560" height="975" alt="Sacola, etiqueta, cartão fidelidade e caneca da Trem de Broa"><img src="img/marca-2.jpg" width="1560" height="975" alt="Conceito e versões do logo da Trem de Broa"></div>
-</div></section>
-<section class="faixa" id="templates"><div class="dentro">
-  <div class="cabeca"><div class="texto">
-    <span class="etiqueta">Amostra, marca fictícia</span>
-    <h2>Templates para redes sociais</h2>
-  </div><div class="texto">
-    <p>Cinco posts e dois stories da Trem de Broa. Textos, preços e cores são editáveis em PowerPoint, então o cliente atualiza o conteúdo sozinho.</p>
-    <div class="links"><a class="botao" href="https://wallaugusto13.github.io/arquivos/templates-trem-de-broa.zip">Baixar os templates</a></div>
-    <p class="so-pdf">wallaugusto13.github.io/arquivos/templates-trem-de-broa.zip</p>
-  </div></div>
-  <div class="posts"><img src="img/post-1.jpg" width="720" height="900" alt="Post de produto com broa e preço"><img src="img/post-2.jpg" width="720" height="900" alt="Post do café da tarde"><img src="img/post-3.jpg" width="720" height="900" alt="Cardápio da semana"><img src="img/post-4.jpg" width="720" height="900" alt="Dica de conservação em três passos"><img src="img/post-5.jpg" width="720" height="900" alt="Aviso de horário de feriado"><img src="img/story-1.jpg" width="720" height="1280" alt="Story da fornada do dia"><img src="img/story-2.jpg" width="720" height="1280" alt="Story com enquete"></div>
-</div></section>
-<section class="faixa claro" id="reels"><div class="dentro lado">
-  <div class="texto">
-    <span class="etiqueta">Amostra, aplicativo fictício</span>
-    <h2>Lembrô: anúncio vertical para Reels e TikTok</h2>
-    <p>Quinze segundos com a dor do estudante na abertura, três telas do aplicativo e a chamada final. Os textos são grandes para funcionar também sem som.</p>
-    <p class="tec">Animação feita com código, em 1080 × 1920. Trilha própria.</p>
-    <p class="so-pdf">Vídeo: wallaugusto13.github.io/#reels</p>
-  </div>
-  <div class="reels"><video class="so-tela" controls playsinline preload="none" poster="img/lembro.jpg" width="720" height="1280" src="arquivos/video-lembro.mp4"></video><img class="so-pdf" src="img/lembro.jpg" width="720" height="1280" alt="Tela de cartões do Lembrô"><img src="img/lembro-8.jpg" width="540" height="960" alt="Tela com o avanço da semana"><img src="img/lembro-11.jpg" width="540" height="960" alt="Tela com a revisão do dia"></div>
-</div></section>
-<section class="faixa" id="planilha"><div class="dentro lado">
-  <div class="texto">
-    <span class="etiqueta">Amostra, dados fictícios</span>
-    <h2>Planilha de prospecção: quem contatar e quando</h2>
-    <p>Lista de empresas sem site próprio, com filtro por segmento, cidade, prioridade e status. Os retornos atrasados ficam em vermelho e telefones repetidos são sinalizados.</p>
-    <p>A aba de resumo conta tudo sozinha e mostra em que etapa está cada segmento. Tenho experiência com prospecção ativa pela VetJr, a empresa júnior de veterinária da UFMG.</p>
-    <p class="tec">Excel, com fórmulas, listas de opções e gráfico.</p>
-    <div class="links"><a class="botao" href="https://wallaugusto13.github.io/amostra-planilha-prospeccao.xlsx">Baixar a planilha</a></div>
-    <p class="so-pdf">wallaugusto13.github.io/amostra-planilha-prospeccao.xlsx</p>
-  </div>
-  <div class="duas"><img class="tela" src="img/planilha-lista.jpg" width="1470" height="578" alt="Lista de empresas fictícias com status coloridos e datas de retorno"><img class="tela" src="img/planilha-resumo.jpg" width="1440" height="730" alt="Resumo com total de empresas, retornos atrasados e gráfico por status"></div>
-</div></section>
-<section class="faixa verde" id="jogo"><div class="dentro lado">
-  <div class="texto">
-    <span class="etiqueta">Projeto próprio, em desenvolvimento</span>
-    <h2>Clínica Vet Idle: um jogo sobre a rotina veterinária</h2>
-    <p>Você recebe os pacientes, abre salas, contrata a equipe e leva a clínica de uma cidade para outra. O tema vem da minha formação em Medicina Veterinária pela UFMG.</p>
-    <p class="tec">JavaScript e Phaser. Arte de Kenney, de uso livre (CC0).</p>
-    <div class="links"><a class="botao" href="https://wallaugusto13.github.io/clinica-vet-idle/">Jogar no navegador</a><a class="botao leve" href="https://github.com/wallaugusto13/clinica-vet-idle">Ver o código</a></div>
-    <p class="so-pdf">wallaugusto13.github.io/clinica-vet-idle</p>
-  </div>
-  <img class="pixel" src="img/jogo.png" width="768" height="500" alt="Planta da clínica em pixel art, com consultórios, laboratório, raio-X, recepção, centro cirúrgico e internação">
-</div></section>
-<section class="faixa claro" id="roteiro"><div class="dentro lado vira">
-  <div class="texto">
-    <span class="etiqueta">Amostra de roteiro</span>
-    <h2>A Loira do Bonfim: roteiro de vídeo narrado</h2>
-    <p>Dois minutos sobre a lenda mais famosa do cemitério de Belo Horizonte, com narração, imagem e som marcados por tempo.</p>
-    <p>As datas foram conferidas em mais de uma fonte, e o que é só boato aparece como boato.</p>
-    <div class="links"><a class="botao" href="https://wallaugusto13.github.io/arquivos/roteiro-loira-do-bonfim.pdf">Ler o roteiro</a></div>
-    <p class="so-pdf">wallaugusto13.github.io/arquivos/roteiro-loira-do-bonfim.pdf</p>
-  </div>
-  <blockquote>“Belo Horizonte, madrugada. Uma mulher loira faz sinal para um táxi e pede uma corrida até o bairro Bonfim. O motorista só vai entender o endereço quando parar o carro.”</blockquote>
-</div></section>
-<section class="faixa" id="banners"><div class="dentro">
-  <div class="texto">
-    <span class="etiqueta">Amostra, marca fictícia</span>
-    <h2>Vértice: banners para redes sociais</h2>
-    <p>Duas peças quadradas para o feed e uma vertical para story, com a mesma identidade visual, para uma consultoria inventada.</p>
-  </div>
-  <div class="banners"><img src="img/banner1.jpg" width="900" height="900" alt="Banner institucional da Vértice"><img src="img/banner2.jpg" width="900" height="900" alt="Banner de credibilidade da Vértice"><img src="img/banner3.jpg" width="720" height="1280" alt="Story da Vértice sobre diagnóstico"></div>
-</div></section>
-<section class="faixa claro" id="cafe"><div class="dentro lado vira">
-  <div class="texto">
-    <span class="etiqueta">Projeto de estudo, empresa fictícia</span>
-    <h2>Café Serrano: página de cafeteria</h2>
-    <p>Página de apresentação com cardápio filtrado por categoria e formulário de contato que confere os campos antes do envio. Ela se ajusta ao celular.</p>
-    <p class="tec">HTML, CSS e JavaScript.</p>
-    <div class="links"><a class="botao" href="https://wallaugusto13.github.io/landing-page-cafeteria/">Abrir a página</a><a class="botao leve" href="https://github.com/wallaugusto13/landing-page-cafeteria">Ver o código</a></div>
-    <p class="so-pdf">wallaugusto13.github.io/landing-page-cafeteria</p>
-  </div>
-  <img class="tela" src="img/cafe.jpg" width="1400" height="876" alt="Página inicial do Café Serrano">
-</div></section>
-<section class="faixa" id="codigo"><div class="dentro">
-  <div class="texto"><span class="etiqueta">Projetos de estudo</span><h2>Código em Python e Java</h2></div>
-  <div class="dois">
-    <div class="texto"><h3>Organizador de arquivos</h3>
-    <p>Separa uma pasta bagunçada em subpastas por tipo. Dá para simular antes, nenhum arquivo é sobrescrito e no fim sai um relatório em CSV.</p>
-    <p class="tec">Python, com 6 testes automatizados.</p>
-    <div class="links"><a class="botao" href="https://github.com/wallaugusto13/python-organizador-arquivos">Ver o código</a></div>
-    <p class="so-pdf">github.com/wallaugusto13/python-organizador-arquivos</p></div>
-    <div class="texto"><h3>Agenda de contatos</h3>
-    <p>Cadastra, busca, edita e exclui contatos pelo terminal e guarda tudo em um banco SQLite. Confere campos obrigatórios e não aceita e-mail repetido.</p>
-    <p class="tec">Java, JDBC e SQL, com 5 testes automatizados.</p>
-    <div class="links"><a class="botao" href="https://github.com/wallaugusto13/java-crud-contatos">Ver o código</a></div>
-    <p class="so-pdf">github.com/wallaugusto13/java-crud-contatos</p></div>
-  </div>
-<pre>$ python organizador.py Downloads --simular
-
-contrato.pdf   -> Documentos/contrato.pdf
-foto.png       -> Imagens/foto.png
-script.py      -> Codigo/script.py
-vendas.xlsx    -> Planilhas/vendas.xlsx
-video.mp4      -> Videos/video.mp4
-
-(Simulação: nenhum arquivo foi movido.)</pre>
-</div></section>
-</main>
-<footer class="faixa topo" id="contato"><div class="dentro" style="display:block"><div class="texto">
-  <h2>Quer conversar sobre um projeto?</h2>
-  <p>Me chame pela plataforma em que você recebeu este portfólio. Conte o que precisa e para quando.</p>
-  <p class="tec">Uso ferramentas de IA como apoio no meu trabalho e reviso tudo antes da entrega.</p>
-</div></div></footer>
-</body>
-</html>
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wallace Soares · sistemas, sites e design</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}body{background:#0b0d12;color:#f2f3f5;font:17px/1.55 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui;line-height:1.02;letter-spacing:-.025em}img{display:block;max-width:100%}a{color:inherit}
+.w{max-width:1180px;margin:auto;padding:0 24px}.ac{color:#c8ff3d}
+header .w{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center;padding-top:80px;padding-bottom:64px}
+h1{font-size:clamp(46px,7.4vw,92px)}header p{font-size:20px;color:#b9bfcb;margin:22px 0 28px;max-width:34em}
+.foto{width:100%;max-width:340px;aspect-ratio:1;object-fit:cover;border-radius:50%;justify-self:center;border:6px solid #c8ff3d}
+.btn{display:inline-block;background:#c8ff3d;color:#0b0d12;font-weight:700;padding:15px 26px;border-radius:99px;text-decoration:none;margin:0 10px 10px 0}.btn.o{background:none;color:#f2f3f5;box-shadow:inset 0 0 0 2px #3a4050}
+.nums{border-block:1px solid #232733}.nums .w{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-top:28px;padding-bottom:28px}.nums b{display:block;font:800 clamp(28px,4vw,46px) 'Bricolage Grotesque';color:#c8ff3d}.nums span{color:#9aa1b0;font-size:15px}
+.case{padding:88px 0;border-bottom:1px solid #232733}.grade{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:center}
+.num{font:800 70px 'Bricolage Grotesque';color:var(--c);display:block}.tag{color:#9aa1b0;font-size:14px}.case h2{font-size:clamp(32px,4vw,48px);margin:10px 0 22px}
+dt{color:var(--c);font-weight:700;margin-top:14px}dd{color:#c5cad4}.ver{display:inline-block;margin-top:22px;font-weight:700}
+.midia{background:var(--c);border-radius:24px;padding:28px}.tela{border-radius:12px;box-shadow:0 18px 40px #0007;width:100%}.sobre{width:82%;margin:-40px 0 0 auto;position:relative}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}.trio img{border-radius:10px;height:100%;object-fit:cover;aspect-ratio:3/4}
+.tit{font-size:clamp(34px,5vw,58px);padding-top:80px;padding-bottom:30px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{background:#141821;border-radius:18px;overflow:hidden}.ph{aspect-ratio:4/3;overflow:hidden;background:#222838}.ph img{width:100%;height:100%;object-fit:cover;object-position:top}.card>div+div{padding:16px}.card span{font-size:13px;color:#c8ff3d}.card h3{font-size:21px;margin:4px 0 6px}.card p{color:#aab0bd;font-size:15px}
+.serv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.serv div{border:1px solid #2a2f3d;border-radius:18px;padding:24px}.serv h3{font-size:24px;margin-bottom:8px}.serv p{color:#aab0bd}
+.fim{background:#c8ff3d;color:#0b0d12;margin-top:88px;padding:80px 0}.fim h2{font-size:clamp(36px,6vw,72px);max-width:14em}.fim p{margin-top:18px;max-width:36em;font-size:19px}.fim small{display:block;margin-top:30px}
+.card .ver{margin-top:10px;font-size:15px}@media print{@page{size:1366px 900px;margin:0}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.case,.fim,.card,.serv{break-inside:avoid}.case{break-before:page}}@media(max-width:800px){header .w,.grade{grid-template-columns:1fr;gap:32px}header .w{padding-top:36px}.foto{order:-1;max-width:180px;justify-self:start}.nums .w{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr;gap:12px}.card h3{font-size:18px}.serv{grid-template-columns:1fr}.case{padding:56px 0}.midia{padding:14px}}
+</style></head><body>
+<header><div class="w"><div><p style="margin:0 0 14px">Wallace Soares · Belo Horizonte, atendimento remoto</p><h1>Sua ideia no ar, <span class="ac">bonita e funcionando.</span></h1>
+<p>Faço sistemas, sites, identidade visual, vídeos curtos e planilhas para negócios que precisam vender mais e se perder menos.</p><a class="btn" href="#trabalhos">Ver os trabalhos</a><a class="btn o" href="#servicos">O que posso fazer por você</a></div><img class="foto" src="img/wallace.png" alt="Wallace Soares"></div></header>
+<div class="nums"><div class="w"><div><b>99,9%</b><span>de cobertura, em cerca de 6 mil plantões por mês na operação de home care que supervisionei</span></div><div><b>2 rodadas</b><span>de ajuste incluídas em todo projeto</span></div><div><b>Prévia</b><span>para você aprovar antes da entrega final</span></div></div></div>
+<div id="trabalhos"></div><section class="case" style="--c:#7c5cff"><div class="w grade"><div class="txt"><span class="num">01</span><span class="tag">Landing page · marca fictícia</span><h2>Cheiro de Novo: a página que leva ao WhatsApp</h2>
+<dl><dt>O problema</dt><dd>Quem presta serviço perde cliente quando só tem o direct para mostrar o trabalho.</dd><dt>O que construí</dt><dd>Página com antes e depois que o visitante arrasta, perguntas frequentes e orçamento que já monta a mensagem.</dd><dt>O que você recebe</dt><dd>Sua página no ar, rápida no celular, com o botão de contato sempre à mão.</dd></dl><a class="ver" href="https://wallaugusto13.github.io/cheiro-de-novo/">Ver funcionando →</a></div><div class="midia"><img class="tela" src="img/limpeza-1.jpg" alt="Início da página"><img class="tela sobre" src="img/limpeza-2.jpg" alt="Antes e depois"></div></div></section><section class="case" style="--c:#ff5a3c"><div class="w grade"><div class="txt"><span class="num">02</span><span class="tag">Identidade visual · marca fictícia</span><h2>Trem de Broa: uma marca com sotaque mineiro</h2>
+<dl><dt>O problema</dt><dd>Negócio pequeno costuma ter um logo solto e cada post com uma cara.</dd><dt>O que construí</dt><dd>Nome, logo e versões, cores, fontes, manual, cinco posts e dois stories editáveis.</dd><dt>O que você recebe</dt><dd>Marca e modelos prontos para você trocar texto e preço sozinho.</dd></dl></div><div class="midia"><img class="tela" src="img/marca-1.jpg" alt="Logo Trem de Broa"><div class="trio"><img class="" src="img/post-1.jpg" alt="Post"><img class="" src="img/post-3.jpg" alt="Post"><img class="" src="img/story-1.jpg" alt="Story"></div></div></div></section><section class="case" style="--c:#2f6bff"><div class="w grade"><div class="txt"><span class="num">03</span><span class="tag">Sistema web · projeto próprio, dados fictícios</span><h2>Escala Fácil: os plantões do dia numa tela só</h2>
+<dl><dt>O problema</dt><dd>Escala de home care espalhada em planilhas e grupos de WhatsApp. Criei este sistema a partir da minha experiência supervisionando essa rotina.</dd><dt>O que construí</dt><dd>Painel do dia com quem confirmou, escala mensal de cada paciente, cadastro de profissionais e mensagem pronta para o WhatsApp.</dd><dt>O que você recebe</dt><dd>Um sistema desenhado em cima da rotina real da sua equipe, que abre no celular e no computador.</dd></dl></div><div class="midia"><img class="tela" src="img/escala-dia.jpg" alt="Plantões do dia"><img class="tela sobre" src="img/escala-mes.jpg" alt="Escala mensal"></div></div></section><section class="case" style="--c:#14b8a6"><div class="w grade"><div class="txt"><span class="num">04</span><span class="tag">Sistema web · demonstração</span><h2>Bicho em Dia: a clínica veterinária organizada</h2>
+<dl><dt>O problema</dt><dd>Agenda num caderno, vacina que vence sem ninguém avisar, caixa fechado de cabeça.</dd><dt>O que construí</dt><dd>Agenda, prontuário, vacinas com aviso por WhatsApp, internação, caixa, estoque e receita em PDF. Sou formado em Medicina Veterinária pela UFMG.</dd><dt>O que você recebe</dt><dd>Um sistema enxuto, sem tela poluída, ajustado ao jeito da sua clínica.</dd></dl></div><div class="midia"><img class="tela" src="img/vet.png" alt="Agenda da clínica"></div></div></section>
+<div class="w"><h2 class="tit">Mais trabalhos</h2><div class="cards"><article class="card" id="app"><div class="ph"><img class="" src="img/passalapis-tutor.jpg" alt="Passa Lápis"></div><div><span>Aplicativo</span><h3>Passa Lápis</h3><p>Tutor de estudos para o Enem com mais de mil questões oficiais.</p><a class="ver" href="https://claude.ai/artifact/ADi2dr64XetDdWUiA6kbCg">Abrir o app →</a></div></article><article class="card" id=""><div class="ph"><img class="" src="img/chat.png" alt="Atendimento no WhatsApp"></div><div><span>Demonstração</span><h3>Atendimento no WhatsApp</h3><p>Conversa que tira dúvidas e marca horário.</p></div></article><article class="card" id="video"><div class="ph"><img class="" src="img/luna-parque.jpg" alt="Luna e Pipoca"></div><div><span>Vídeo animado</span><h3>Luna e Pipoca</h3><p>Animação infantil com narração e trilha.</p><a class="ver" href="https://youtu.be/pddMJRRQvkc">Assistir →</a></div></article><article class="card" id="reels"><div class="ph"><img class="" src="img/lembro.jpg" alt="Lembrô"></div><div><span>Vídeo · app fictício</span><h3>Lembrô</h3><p>Anúncio vertical de 15 segundos para Reels e TikTok.</p><a class="ver" href="arquivos/video-lembro.mp4">Assistir →</a></div></article><article class="card" id=""><div class="ph"><img class="" src="img/planilha-resumo.jpg" alt="Planilha de prospecção"></div><div><span>Excel</span><h3>Planilha de prospecção</h3><p>Quem contatar, quando e em que etapa está.</p><a class="ver" href="amostra-planilha-prospeccao.xlsx">Baixar →</a></div></article><article class="card" id=""><div class="ph"><img class="" src="img/jogo.png" alt="Clínica Vet Idle"></div><div><span>Jogo</span><h3>Clínica Vet Idle</h3><p>Jogo sobre a rotina veterinária, em desenvolvimento.</p><a class="ver" href="https://wallaugusto13.github.io/clinica-vet-idle/">Jogar →</a></div></article><article class="card" id=""><div class="ph"><img class="" src="img/banner1.jpg" alt="Vértice"></div><div><span>Banners · marca fictícia</span><h3>Vértice</h3><p>Peças para feed e story com a mesma identidade.</p></div></article><article class="card" id=""><div class="ph"><img class="" src="img/cafe.jpg" alt="Café Serrano"></div><div><span>Site · projeto de estudo</span><h3>Café Serrano</h3><p>Cardápio filtrável e formulário de contato.</p><a class="ver" href="https://wallaugusto13.github.io/landing-page-cafeteria/">Abrir a página →</a></div></article></div>
+<p style="margin-top:22px;color:#aab0bd">Também: <a href="arquivos/manual-trem-de-broa.pdf">manual da marca</a> · <a href="arquivos/templates-trem-de-broa.zip">templates editáveis</a> · <a href="arquivos/roteiro-loira-do-bonfim.pdf">roteiro A Loira do Bonfim</a> · <a href="https://github.com/wallaugusto13">código em Python e Java</a> · <a href="Wallace-Soares-Portfolio.pdf">versão em PDF</a></p>
+<h2 class="tit" id="servicos">O que posso fazer por você</h2><div class="serv">
+<div><h3>Sistemas e apps</h3><p>Controle de escalas, agenda, cadastro, caixa. Para sair da planilha solta.</p></div><div><h3>Sites e landing pages</h3><p>Página rápida no celular, com caminho direto para o seu WhatsApp.</p></div><div><h3>Marca e redes sociais</h3><p>Logo, manual, posts e stories que você mesmo consegue editar.</p></div>
+<div><h3>Vídeos curtos</h3><p>Anúncios verticais e animações com texto, voz e trilha.</p></div><div><h3>Planilhas e automações</h3><p>Fórmulas, painéis e tarefas repetidas resolvidas.</p></div><div><h3>Texto e roteiro</h3><p>Roteiros narrados com fatos conferidos.</p></div></div></div>
+<div class="fim"><div class="w"><h2>Me conta o problema. Eu volto com um caminho.</h2><p>Chame pela plataforma em que recebeu este portfólio e diga o que precisa e para quando.</p><small>Projetos próprios e demonstrações. Marcas e dados fictícios estão identificados. Uso ferramentas de IA como apoio e reviso tudo antes da entrega.</small></div></div>
+</body></html>
