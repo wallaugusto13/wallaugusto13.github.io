@@ -3,9 +3,9 @@
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}body{background:#0b0d12;color:#f2f3f5;font:17px/1.55 Figtree,system-ui,sans-serif}
 h1,h2,h3{font-family:'Bricolage Grotesque',system-ui;line-height:1.02;letter-spacing:-.025em}img{display:block;max-width:100%}a{color:inherit}
 .w{max-width:1180px;margin:auto;padding:0 24px}.ac{color:#c8ff3d}
-header .w{padding-top:80px;padding-bottom:64px}
-h1{font-size:clamp(46px,7.4vw,92px)}header p{font-size:20px;color:#b9bfcb;margin:22px 0 28px;max-width:34em}
-.foto{width:100%;max-width:340px;aspect-ratio:1;object-fit:cover;border-radius:50%;justify-self:center;border:6px solid #c8ff3d}
+header .w{display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px;padding-top:80px;padding-bottom:64px}
+h1{font-size:clamp(46px,7.4vw,92px)}header p{font-size:20px;color:#b9bfcb;margin:22px 0 28px;max-width:34em;margin-left:auto;margin-right:auto}
+.foto{width:240px;max-width:70%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid #c8ff3d}
 .btn{display:inline-block;background:#c8ff3d;color:#0b0d12;font-weight:700;padding:15px 26px;border-radius:99px;text-decoration:none;margin:0 10px 10px 0}.btn.o{background:none;color:#f2f3f5;box-shadow:inset 0 0 0 2px #3a4050}
 .nums{border-block:1px solid #232733}.nums .w{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-top:28px;padding-bottom:28px}.nums b{display:block;font:800 clamp(28px,4vw,46px) 'Bricolage Grotesque';color:#c8ff3d}.nums span{color:#9aa1b0;font-size:15px}
 .case{padding:88px 0;border-bottom:1px solid #232733}.grade{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:center}
@@ -17,9 +17,9 @@ dt{color:var(--c);font-weight:700;margin-top:14px}dd{color:#c5cad4}.ver{display:
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{background:#141821;border-radius:18px;overflow:hidden}.ph{aspect-ratio:4/3;overflow:hidden;background:#222838}.ph img{width:100%;height:100%;object-fit:cover;object-position:top}.card>div+div{padding:16px}.card span{font-size:13px;color:#c8ff3d}.card h3{font-size:21px;margin:4px 0 6px}.card p{color:#aab0bd;font-size:15px}
 .serv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.serv div{border:1px solid #2a2f3d;border-radius:18px;padding:24px}.serv h3{font-size:24px;margin-bottom:8px}.serv p{color:#aab0bd}
 .fim{background:#c8ff3d;color:#0b0d12;margin-top:88px;padding:80px 0}.fim h2{font-size:clamp(36px,6vw,72px);max-width:14em}.fim p{margin-top:18px;max-width:36em;font-size:19px}.fim small{display:block;margin-top:30px}
-.card .ver{margin-top:10px;font-size:15px}@media print{@page{size:1366px 900px;margin:0}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.case,.fim,.card,.serv{break-inside:avoid}.case{break-before:page}}@media(max-width:800px){.grade{grid-template-columns:1fr;gap:32px}header .w{padding-top:36px}.foto{order:-1;max-width:180px;justify-self:start}.nums .w{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr;gap:12px}.card h3{font-size:18px}.serv{grid-template-columns:1fr}.case{padding:56px 0}.midia{padding:14px}}
+.card .ver{margin-top:10px;font-size:15px}@media print{@page{size:1366px 900px;margin:0}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.case,.fim,.card,.serv{break-inside:avoid}.case{break-before:page}}@media(max-width:800px){.grade{grid-template-columns:1fr;gap:32px}header .w{padding-top:36px}.foto{width:200px}.nums .w{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr;gap:12px}.card h3{font-size:18px}.serv{grid-template-columns:1fr}.case{padding:56px 0}.midia{padding:14px}}
 </style></head><body>
-<header><div class="w"><div><p style="margin:0 0 14px">Wallace Soares · Belo Horizonte, atendimento remoto</p><h1>Sua ideia no ar, <span class="ac">bonita e funcionando.</span></h1>
+<header><div class="w"><img class="foto" src="img/wallace.png" alt="Wallace Soares"><div><p style="margin:0 auto 14px">Wallace Soares · Belo Horizonte, atendimento remoto</p><h1>Sua ideia no ar, <span class="ac">bonita e funcionando.</span></h1>
 <p>Faço sistemas, sites, identidade visual, vídeos curtos e planilhas para negócios que precisam vender mais e se perder menos.</p><a class="btn" href="#trabalhos">Ver os trabalhos</a><a class="btn o" href="#servicos">O que posso fazer por você</a></div></div></header>
 <div class="nums"><div class="w"><div><b>99,9%</b><span>de cobertura, em cerca de 6 mil plantões por mês na operação de home care que supervisionei</span></div><div><b>2 rodadas</b><span>de ajuste incluídas em todo projeto</span></div><div><b>Prévia</b><span>para você aprovar antes da entrega final</span></div></div></div>
 <div id="trabalhos"></div><section class="case" style="--c:#7c5cff"><div class="w grade"><div class="txt"><span class="num">01</span><span class="tag">Landing page · marca fictícia</span><h2>Cheiro de Novo: a página que leva ao WhatsApp</h2>
